@@ -14,7 +14,7 @@
 | `ddgui.ico` | 程序图标 |
 | `README.md` | 本说明 |
 
-![界面截图](screenshots/main.png)
+![界面截图](screenshots/screenshot.png)
 
 程序启动时会自动在下面两个位置找 `DepotDownloader.exe`：
 
